@@ -1,0 +1,10 @@
+[
+  {
+    "Description": "MyubuntuOVA",
+    "Format": "ova",
+    "UserBucket": {
+      "S3Bucket": "ubuntu-server-btk",
+      "S3Key": "App-Ubuntu-Server.ova"
+    }
+  }
+]
